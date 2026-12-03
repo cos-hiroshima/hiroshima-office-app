@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1796256095748asnbwkzjnlu",
+    "emp_id": "emp010",
+    "emp_name": "陶山 涼",
+    "action": "LOGIN",
+    "detail": "ログイン成功",
+    "created_at": "2026-12-03 00:01:35"
+  },
+  {
     "id": "id17962554476835axwx3b5gph",
     "emp_id": "emp007",
     "emp_name": "濱口 夏野",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "藤原 温大 2026-10/20→在宅",
     "created_at": "2026-10-26 04:38:50"
-  },
-  {
-    "id": "id17929893602210zg6joekdfp",
-    "emp_id": "emp006",
-    "emp_name": "藤原 温大",
-    "action": "LOGIN",
-    "detail": "ログイン成功",
-    "created_at": "2026-10-26 04:36:00"
   }
 ]
