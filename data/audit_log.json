@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1796365072756kz0urae7mb",
+    "emp_id": "emp012",
+    "emp_name": "森口 祥子",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "森口 祥子 2026-12/9→有休",
+    "created_at": "2026-12-04 06:17:52"
+  },
+  {
     "id": "id1796364998622lj5i96ad6jg",
     "emp_id": "emp012",
     "emp_name": "森口 祥子",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-10-28 01:30:09"
-  },
-  {
-    "id": "id1793145371424r3593xsq39m",
-    "emp_id": "emp002",
-    "emp_name": "山下 栞奈",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "山下 栞奈 2026-11/10→休日",
-    "created_at": "2026-10-27 23:56:11"
   }
 ]
