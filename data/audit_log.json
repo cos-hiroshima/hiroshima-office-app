@@ -1,5 +1,13 @@
 [
   {
+    "id": "id179660582052221qkzb2cvzd",
+    "emp_id": "emp013",
+    "emp_name": "永久 寛基",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "永久 寛基 2026-12/1→在宅",
+    "created_at": "2026-12-07 01:10:20"
+  },
+  {
     "id": "id1796605817312vy6w8d4m5zg",
     "emp_id": "emp013",
     "emp_name": "永久 寛基",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-10-29 02:48:06"
-  },
-  {
-    "id": "id179323119953053982uautib",
-    "emp_id": "emp007",
-    "emp_name": "濱口 夏野",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "濱口 夏野 2026-10/29→在宅",
-    "created_at": "2026-10-28 23:46:39"
   }
 ]
