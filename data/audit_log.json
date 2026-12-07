@@ -1,5 +1,13 @@
 [
   {
+    "id": "id17966059029634hh1dz8htag",
+    "emp_id": "emp013",
+    "emp_name": "永久 寛基",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "永久 寛基 2026-12/21→有休",
+    "created_at": "2026-12-07 01:11:42"
+  },
+  {
     "id": "id1796605886970malyj40k6la",
     "emp_id": "emp013",
     "emp_name": "永久 寛基",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "藤原 温大 2026-11/2→出社",
     "created_at": "2026-10-30 05:23:01"
-  },
-  {
-    "id": "id1793337752750sas1rzkqdy",
-    "emp_id": "emp006",
-    "emp_name": "藤原 温大",
-    "action": "LOGIN",
-    "detail": "ログイン成功",
-    "created_at": "2026-10-30 05:22:32"
   }
 ]
