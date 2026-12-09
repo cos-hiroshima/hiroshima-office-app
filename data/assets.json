@@ -327,7 +327,7 @@
     "note": "拠点間バックアップSVR",
     "active": 1,
     "created_at": "2026-12-09 09:35:11",
-    "updated_at": "2026-12-09 02:21:54"
+    "updated_at": "2026-12-09 02:21:57"
   },
   {
     "id": "id17967765115087a470cc67a",
@@ -338,7 +338,7 @@
     "model": "外付けHDD(2TB)",
     "serial": "",
     "location": "サーバーラック",
-    "manager_id": "拠点間バックアップHDD",
+    "manager_id": null,
     "buy_date": null,
     "lease_end": null,
     "cpu": "",
@@ -346,10 +346,10 @@
     "hdd": "",
     "os": "",
     "etc": "",
-    "note": "",
+    "note": "拠点間バックアップHDD",
     "active": 1,
     "created_at": "2026-12-09 09:35:11",
-    "updated_at": "2026-12-09 09:35:11"
+    "updated_at": "2026-12-09 02:22:43"
   },
   {
     "id": "id1796776511508c789c7736a",
