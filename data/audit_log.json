@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1796795466673duznsyfqx5r",
+    "emp_id": "emp015",
+    "emp_name": "宗東佑美",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "宗東佑美 2026-12/24→客先",
+    "created_at": "2026-12-09 05:51:06"
+  },
+  {
     "id": "id17967954144406rnvxrin70c",
     "emp_id": "emp015",
     "emp_name": "宗東佑美",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-11-03 23:48:37"
-  },
-  {
-    "id": "id1793593955534mn0f85p9mss",
-    "emp_id": "emp015",
-    "emp_name": "宗東佑美",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "宗東佑美 2026-11/30→在宅",
-    "created_at": "2026-11-02 04:32:35"
   }
 ]
