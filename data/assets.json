@@ -382,7 +382,7 @@
     "model": "外付けHDD(2TB)",
     "serial": "",
     "location": "サーバーラック",
-    "manager_id": "拠点間バックアップHDD",
+    "manager_id": null,
     "buy_date": null,
     "lease_end": null,
     "cpu": "",
@@ -390,10 +390,10 @@
     "hdd": "",
     "os": "",
     "etc": "",
-    "note": "",
+    "note": "拠点間バックアップHDD",
     "active": 1,
     "created_at": "2026-12-09 09:35:11",
-    "updated_at": "2026-12-09 09:35:11"
+    "updated_at": "2026-12-09 02:23:07"
   },
   {
     "id": "id17967765115089c1ff6dda6",
