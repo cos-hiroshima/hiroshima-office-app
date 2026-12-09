@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1796782968879p5ahwwvg6va",
+    "emp_id": "emp011",
+    "emp_name": "クニサキ 望里",
+    "action": "EDIT_ASSET",
+    "detail": "cos1-5-027",
+    "created_at": "2026-12-09 02:22:48"
+  },
+  {
     "id": "id1796782923067rjo06rczvn8",
     "emp_id": "emp011",
     "emp_name": "クニサキ 望里",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-11-02 04:15:30"
-  },
-  {
-    "id": "id1793592921413qgk7qmuqf6",
-    "emp_id": "emp002",
-    "emp_name": "山下 栞奈",
-    "action": "LOGIN",
-    "detail": "ログイン成功",
-    "created_at": "2026-11-02 04:15:21"
   }
 ]
