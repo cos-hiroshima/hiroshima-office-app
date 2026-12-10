@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1796887713674q6zpkv0gx8k",
+    "emp_id": "emp007",
+    "emp_name": "濱口 夏野",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "濱口 夏野 2026-12/17→在宅",
+    "created_at": "2026-12-10 07:28:33"
+  },
+  {
     "id": "id1796887652367i5acr24aqw",
     "emp_id": "emp007",
     "emp_name": "濱口 夏野",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "藤原 温大 2026-11/20→在宅",
     "created_at": "2026-11-04 00:07:27"
-  },
-  {
-    "id": "id1793750817701tisptrgpr6",
-    "emp_id": "emp006",
-    "emp_name": "藤原 温大",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "藤原 温大 2026-11/11→在宅",
-    "created_at": "2026-11-04 00:06:57"
   }
 ]
