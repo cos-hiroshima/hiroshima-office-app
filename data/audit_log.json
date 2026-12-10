@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1796888486945n85okv7hoe",
+    "emp_id": "emp007",
+    "emp_name": "濱口 夏野",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "濱口 夏野 2026-12/21→在宅",
+    "created_at": "2026-12-10 07:41:26"
+  },
+  {
     "id": "id1796888485259q97jhsxl2p",
     "emp_id": "emp007",
     "emp_name": "濱口 夏野",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "永久 寛基 2026-11/2→出社",
     "created_at": "2026-11-04 00:13:34"
-  },
-  {
-    "id": "id17937512063660in6snr451eq",
-    "emp_id": "emp013",
-    "emp_name": "永久 寛基",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "クニサキ 望里 2026-11/2→在宅",
-    "created_at": "2026-11-04 00:13:26"
   }
 ]
