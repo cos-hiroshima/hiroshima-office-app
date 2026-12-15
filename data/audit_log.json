@@ -1,5 +1,13 @@
 [
   {
+    "id": "id179731911032563ja1xzudg8",
+    "emp_id": "emp002",
+    "emp_name": "山下 栞奈",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "山下 栞奈 2026-12/18→在宅",
+    "created_at": "2026-12-15 07:18:30"
+  },
+  {
     "id": "id1797319106524onjhtgn02id",
     "emp_id": "emp002",
     "emp_name": "山下 栞奈",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "藤原 温大 2026-11/23→在宅",
     "created_at": "2026-11-05 04:11:53"
-  },
-  {
-    "id": "id1793851910771r8c9wzweyu",
-    "emp_id": "emp007",
-    "emp_name": "濱口 夏野",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "濱口 夏野 2026-11/16→在宅",
-    "created_at": "2026-11-05 04:11:50"
   }
 ]
