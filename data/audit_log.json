@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1797476319081umzxjedpf5t",
+    "emp_id": "emp007",
+    "emp_name": "濱口 夏野",
+    "action": "LOGIN",
+    "detail": "ログイン成功",
+    "created_at": "2026-12-17 02:58:39"
+  },
+  {
     "id": "id1797471061823h5k1wi60hqv",
     "emp_id": "emp014",
     "emp_name": "中村 綾弥",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-11-06 00:23:12"
-  },
-  {
-    "id": "id1793922574269w8djq1f8h",
-    "emp_id": "emp007",
-    "emp_name": "濱口 夏野",
-    "action": "LOGIN",
-    "detail": "ログイン成功",
-    "created_at": "2026-11-05 23:49:34"
   }
 ]
