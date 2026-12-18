@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1797584156643vhn8m3xu19b",
+    "emp_id": "emp006",
+    "emp_name": "藤原 温大",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "藤原 温大 2026-12/18→出社",
+    "created_at": "2026-12-18 08:55:56"
+  },
+  {
     "id": "id1797584114767kb45lvofflk",
     "emp_id": "emp006",
     "emp_name": "藤原 温大",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-11-10 00:16:40"
-  },
-  {
-    "id": "id1794268552568hr1pxm30qb",
-    "emp_id": "emp006",
-    "emp_name": "藤原 温大",
-    "action": "LOGIN",
-    "detail": "ログイン成功",
-    "created_at": "2026-11-09 23:55:52"
   }
 ]
