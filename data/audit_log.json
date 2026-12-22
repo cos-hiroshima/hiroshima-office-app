@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1797907912484n29pr2c035",
+    "emp_id": "emp006",
+    "emp_name": "藤原 温大",
+    "action": "EDIT_KEY",
+    "detail": "T25562097-0000007",
+    "created_at": "2026-12-22 02:51:52"
+  },
+  {
     "id": "id1797907889220bvfjjk9mker",
     "emp_id": "emp006",
     "emp_name": "藤原 温大",
@@ -2390,13 +2398,5 @@
     "action": "LOGIN",
     "detail": "ログイン成功",
     "created_at": "2026-11-12 08:02:20"
-  },
-  {
-    "id": "id17944411769667436jkynn6t",
-    "emp_id": "emp001",
-    "emp_name": "西浦 靖裕",
-    "action": "LOGIN",
-    "detail": "ログイン成功",
-    "created_at": "2026-11-11 23:52:56"
   }
 ]
