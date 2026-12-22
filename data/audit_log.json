@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1797906692067h5l6i5s04e",
+    "emp_id": "emp016",
+    "emp_name": "岡本光太郎",
+    "action": "LOGIN",
+    "detail": "ログイン成功",
+    "created_at": "2026-12-22 02:31:32"
+  },
+  {
     "id": "id1797906100897bftto0t486q",
     "emp_id": "emp016",
     "emp_name": "岡本光太郎",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "中村 綾弥 2026-11/21→出社",
     "created_at": "2026-11-10 04:26:26"
-  },
-  {
-    "id": "id17942847293615t9mibul54",
-    "emp_id": "emp001",
-    "emp_name": "西浦 靖裕",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "西浦 靖裕 2026-11/27→出社",
-    "created_at": "2026-11-10 04:25:29"
   }
 ]
