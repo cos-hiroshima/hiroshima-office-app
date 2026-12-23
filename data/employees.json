@@ -133,7 +133,7 @@
   {
     "id": "emp013",
     "name": "永久 寛基",
-    "name_kana": "ナガク ヒロキ",
+    "name_kana": "ナガヒサ ヒロキ",
     "emp_type": "社員",
     "status": "在籍",
     "role": "member",
@@ -143,8 +143,8 @@
     "join_date": "",
     "project_id": "pj001",
     "note": "",
-    "created_at": "2026-07-03 02:51:03",
-    "updated_at": "2026-07-03 02:51:03",
+    "created_at": "2026-12-23 02:07:53",
+    "updated_at": "2026-12-23 02:07:53",
     "has_password": 0,
     "last_login": null
   },
