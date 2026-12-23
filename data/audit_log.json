@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1797990811168u482bmtzqps",
+    "emp_id": "emp010",
+    "emp_name": "陶山 涼",
+    "action": "EDIT_KEY",
+    "detail": "T25562096-0000008",
+    "created_at": "2026-12-23 01:53:31"
+  },
+  {
     "id": "id1797990794294jrjdfj6yzuk",
     "emp_id": "emp010",
     "emp_name": "陶山 涼",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "陶山 涼 2026-11/27→客先",
     "created_at": "2026-11-19 07:54:47"
-  },
-  {
-    "id": "id17950748852163jgmumldbsa",
-    "emp_id": "emp010",
-    "emp_name": "陶山 涼",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "陶山 涼 2026-11/27→出社",
-    "created_at": "2026-11-19 07:54:45"
   }
 ]
