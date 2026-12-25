@@ -1,5 +1,13 @@
 [
   {
+    "id": "id1798159937173v0aj8wblto",
+    "emp_id": "emp013",
+    "emp_name": "永久 寛基",
+    "action": "EDIT_ATTENDANCE",
+    "detail": "永久 寛基 2026-12/11→出社",
+    "created_at": "2026-12-25 00:52:17"
+  },
+  {
     "id": "id1798159913889aduj3gye9kg",
     "emp_id": "emp013",
     "emp_name": "永久 寛基",
@@ -2390,13 +2398,5 @@
     "action": "EDIT_ATTENDANCE",
     "detail": "陶山 涼 2026-12/21→出社",
     "created_at": "2026-11-19 07:56:35"
-  },
-  {
-    "id": "id1795074991517jgwmqt2hmkn",
-    "emp_id": "emp010",
-    "emp_name": "陶山 涼",
-    "action": "EDIT_ATTENDANCE",
-    "detail": "陶山 涼 2026-12/30→休日",
-    "created_at": "2026-11-19 07:56:31"
   }
 ]
